@@ -30,18 +30,18 @@
     "isTemplate": false
   },
   {
-    "name": "[Your Name Here]",
-    "github": "template-frontend",
-    "role": "Starter Template — Frontend",
+    "name": "Saket Raj",
+    "github": "happy370",
+    "role": "Begineer",
     "track": "Frontend & Web",
-    "year": "Open Slot",
-    "tagline": "Copy members/_template/ into members/<your-github>/ to claim your branch on the tree!",
+    "year": "B.Tech CSE 1st",
+    "tagline": "Building open-source engineering culture at NIT Manipur — beyond learning, into building.",
     "tags": [
       "HTML",
       "CSS",
       "UI"
     ],
-    "folder": "members/_template/index.html",
+    "folder": "members/saket/index.html",
     "isTemplate": true
   },
   {
